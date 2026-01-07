@@ -1,0 +1,4 @@
+Bread: White
+Meat: Turkey
+Cheese: Cheddar
+Condiment: Mayo
